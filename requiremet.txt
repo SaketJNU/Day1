@@ -1,0 +1,5 @@
+1. Python 3.8+
+2. Pylint
+3. Python
+4. Django (Beautiful syntax)
+5. 
